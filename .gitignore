@@ -1,0 +1,36 @@
+# Visual Studio / .NET
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build
+bin/
+obj/
+Debug/
+Release/
+
+# Rider
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Packages
+*.nupkg
+packages/
+
+# Publish output
+*.Publish.xml
+
+# Resx / Local user
+*.local
+
+# OS generated
+Thumbs.db
+desktop.ini
+
+# Others
+*.log
